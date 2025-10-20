@@ -1,0 +1,5 @@
+scipy
+#stats
+numpy
+matplotlib
+pandas
